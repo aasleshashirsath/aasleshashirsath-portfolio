@@ -9,9 +9,9 @@ a{color:inherit;text-decoration:none}
 .dv{font-family:var(--dev);font-weight:700}
 /* living background */
 .bg{position:fixed;inset:0;z-index:-2;background:
- radial-gradient(ellipse 55% 45% at var(--mx,72%) var(--my,18%),#a80f1f32,transparent 58%),
- radial-gradient(ellipse 60% 50% at 8% 95%,#6d0a1624,transparent 60%),
- radial-gradient(ellipse 40% 40% at 95% 70%,#4a06101b,transparent 62%),#050505}
+ radial-gradient(ellipse 55% 45% at var(--mx,72%) var(--my,18%),#a80f1f23,transparent 58%),
+ radial-gradient(ellipse 60% 50% at 8% 95%,#6d0a1619,transparent 60%),
+ radial-gradient(ellipse 40% 40% at 95% 70%,#4a061013,transparent 62%),#050505}
 .grain,.grain2{position:fixed;pointer-events:none;z-index:90;mix-blend-mode:overlay;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
 .grain{inset:-60px;opacity:.16;animation:gr .9s steps(5) infinite}
 @keyframes gr{20%{transform:translate(-18px,12px)}40%{transform:translate(14px,-20px)}60%{transform:translate(-10px,-8px)}80%{transform:translate(20px,16px)}}
@@ -211,10 +211,10 @@ h1.pg .dv,h1 .dv{font-size:1.18em;letter-spacing:0;line-height:.9}
 @media(hover:none){.tile .cap{transform:none}.tile .go{opacity:1;transform:none}}
 
 .bgx{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
-.bgx i{position:absolute;border-radius:50%;filter:blur(70px);animation:drift 24s ease-in-out infinite alternate}
-.bgx i:nth-of-type(1){width:46vmax;height:46vmax;left:-14vmax;top:6vh;background:#a80f1f3a}
-.bgx i:nth-of-type(2){width:38vmax;height:38vmax;right:-12vmax;top:42vh;background:#6d0a164b;animation-duration:30s;animation-delay:-9s}
-.bgx i:nth-of-type(3){width:28vmax;height:28vmax;left:36%;bottom:-14vmax;background:#d01a2e24;animation-duration:36s;animation-delay:-15s}
+.bgx i{position:absolute;border-radius:50%;filter:blur(100px);animation:drift 24s ease-in-out infinite alternate}
+.bgx i:nth-of-type(1){width:46vmax;height:46vmax;left:-14vmax;top:6vh;background:#a80f1f29}
+.bgx i:nth-of-type(2){width:38vmax;height:38vmax;right:-12vmax;top:42vh;background:#6d0a1634;animation-duration:30s;animation-delay:-9s}
+.bgx i:nth-of-type(3){width:28vmax;height:28vmax;left:36%;bottom:-14vmax;background:#d01a2e19;animation-duration:36s;animation-delay:-15s}
 @keyframes drift{to{transform:translate(9vmax,-7vmax) scale(1.2)}}
 .divm .mqt{gap:32px}.divm span{font-size:clamp(20px,2.6vw,36px)}.divm i{font-size:clamp(20px,2.6vw,36px)}
 .brief{grid-template-columns:1fr 1.6fr}.brief .wst{order:-1;justify-self:start}
