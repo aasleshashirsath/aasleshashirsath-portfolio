@@ -111,3 +111,9 @@ if(dk){var N=[['Last 2 a.m. Google search','Add yours here. The stranger, the be
 var up=document.getElementById('up');addEventListener('scroll',function(){up.classList.toggle('on',scrollY>500)},{passive:true});up.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
 })();
 
+
+(function(){var calm=matchMedia('(prefers-reduced-motion:reduce)').matches;
+document.querySelectorAll('.tile').forEach(function(t){var im=t.querySelector('.im');t.addEventListener('mousemove',function(e){var r=im.getBoundingClientRect();im.style.setProperty('--gx',(e.clientX-r.left)+'px');im.style.setProperty('--gy',(e.clientY-r.top)+'px')})});
+var f=document.querySelector('.tile.feat .im');
+if(f&&!calm)addEventListener('scroll',function(){var r=f.getBoundingClientRect(),p=(r.top+r.height/2-innerHeight/2)/innerHeight*-40;f.style.backgroundPosition='center calc(50% + '+Math.max(-30,Math.min(30,p))+'px)'},{passive:true});
+})();
